@@ -29,8 +29,8 @@
 
 <p align="center"><img src="profile/cards/title-projects.svg" width="100%" alt="Projects"/></p>
 
-<p align="center"><a href="https://github.com/Kundaisaira?tab=repositories"><img src="profile/cards/project-1.svg" width="49%" alt="portfolio-website"/></a>
-  <a href="https://github.com/Kundaisaira?tab=repositories"><img src="profile/cards/project-2.svg" width="49%" alt="task-board-react"/></a></p>
+<p align="center"><a href="https://github.com/Kundaisaira/Kundaisaira"><img src="profile/cards/project-1.svg" width="49%" alt="Kundaisaira"/></a>
+  <a href="https://github.com/Kundaisaira/CA3-LeetCode-C_22"><img src="profile/cards/project-2.svg" width="49%" alt="CA3-LeetCode-C_22"/></a></p>
 
 <p align="center"><a href="https://github.com/Kundaisaira?tab=repositories"><img src="profile/cards/project-3.svg" width="49%" alt="figma-ui-kit"/></a>
   <a href="https://github.com/Kundaisaira?tab=repositories"><img src="profile/cards/project-4.svg" width="49%" alt="dsa-in-c-and-java"/></a></p>
